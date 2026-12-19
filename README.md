@@ -11,6 +11,11 @@ This repository records a reproducible setup for using CrossDesk on macOS with a
 - Target mode: `2560×1600 @ 60 Hz`
 - Custom timing: CVT-RB style timing created by SwitchResX
 
+## Official sources
+
+- CrossDesk: https://crossdesk.app/
+- SwitchResX: https://www.madrau.com/download/index.html
+
 ## Recovery steps
 
 1. Install CrossDesk from its official macOS source.
