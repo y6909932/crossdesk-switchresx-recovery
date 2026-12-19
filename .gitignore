@@ -1,0 +1,10 @@
+.DS_Store
+*.plist
+*.log
+*.ips
+*.dmg
+*.pkg
+*.zip
+*.app
+.env
+secrets/

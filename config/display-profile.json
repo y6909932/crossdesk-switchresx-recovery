@@ -1,0 +1,22 @@
+{
+  "display_name": "UGREEN",
+  "target_resolution": {
+    "width": 2560,
+    "height": 1600,
+    "refresh_hz": 60.0
+  },
+  "switchresx_custom_mode": {
+    "active_width": 2560,
+    "active_height": 1600,
+    "pixel_clock_mhz": 268.5625,
+    "front_porch_width": 48,
+    "front_porch_height": 3,
+    "sync_width": 32,
+    "sync_height": 6,
+    "back_porch_width": 80,
+    "back_porch_height": 37,
+    "positive_sync_horizontal": true,
+    "positive_sync_vertical": false,
+    "interlaced": false
+  }
+}

@@ -1,0 +1,5 @@
+CrossDesk executable
+b631309cd7888a28715108d4b35811783a48b42fff824fdde09d37bb98aada9f
+
+SwitchResX executable
+9ee0f9f91b31c46de2af5dde754e5d5e1d1d7d50a0b04348ea75a61a58da21ed
